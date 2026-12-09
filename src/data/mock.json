@@ -1,0 +1,77 @@
+{
+  "vehicle": {
+    "id": "veh-1",
+    "make": "Volkswagen",
+    "model": "Golf",
+    "year": 2019,
+    "plate": "WX 1234A",
+    "mileageKm": 87420
+  },
+  "healthScore": 72,
+  "upcoming": {
+    "id": "up-1",
+    "title": "Wymiana oleju i filtra",
+    "dueLabel": "za 800 km",
+    "kind": "oil"
+  },
+  "signals": [
+    {
+      "id": "sig-1",
+      "title": "Klocki hamulcowe â€” przÃ³d",
+      "detail": "GruboÅ›Ä‡ na granicy. Zaplanuj wymianÄ™ w ciÄ…gu 2â€“3 tygodni.",
+      "severity": "soon"
+    },
+    {
+      "id": "sig-2",
+      "title": "CiÅ›nienie w oponie (tyÅ‚ lewy)",
+      "detail": "Ostatni odczyt poniÅ¼ej normy. SprawdÅº przed dÅ‚uÅ¼szÄ… trasÄ….",
+      "severity": "urgent"
+    },
+    {
+      "id": "sig-3",
+      "title": "Filtr kabinowy",
+      "detail": "Zalecana wymiana przy nastÄ™pnym serwisie oleju.",
+      "severity": "ok"
+    },
+    {
+      "id": "sig-4",
+      "title": "PrzeglÄ…d techniczny",
+      "detail": "Termin za ok. 6 tygodni â€” ustaw przypomnienie.",
+      "severity": "soon"
+    }
+  ],
+  "spendSeries": [
+    { "month": "2026-07", "label": "Lip", "amountPln": 180 },
+    { "month": "2026-08", "label": "Sie", "amountPln": 0 },
+    { "month": "2026-09", "label": "Wrz", "amountPln": 940 },
+    { "month": "2026-10", "label": "PaÅº", "amountPln": 120 },
+    { "month": "2026-11", "label": "Lis", "amountPln": 260 },
+    { "month": "2026-12", "label": "Gru", "amountPln": 75 }
+  ],
+  "insights": [
+    {
+      "id": "in-1",
+      "title": "Hamulce zaraz po oleju",
+      "body": "Przy Twoim przebiegu wymiana klockÃ³w razem z olejem zwykle wychodzi taniej niÅ¼ dwie osobne wizyty â€” mniej robocizny i jeden dojazd.",
+      "imageKey": "brakes"
+    },
+    {
+      "id": "in-2",
+      "title": "CiÅ›nienie = spalanie",
+      "body": "Niedopompowane koÅ‚o potrafi podnieÅ›Ä‡ spalanie o kilka procent i Å›cieraÄ‡ bieÅ¼nik nierÃ³wno. 5 minut na stacji czÄ™sto zwraca siÄ™ w jednym baku.",
+      "imageKey": "tire"
+    },
+    {
+      "id": "in-3",
+      "title": "Sezon na pÅ‚yn do spryskiwaczy",
+      "body": "Zima w PL: zanim spadnie temperatura, sprawdÅº stÄ™Å¼enie pÅ‚ynu. To tani punkt, ktÃ³ry ratuje widocznoÅ›Ä‡ i unikasz krysztaÅ‚kÃ³w w dyszach.",
+      "imageKey": "winter"
+    },
+    {
+      "id": "in-4",
+      "title": "Historia kosztÃ³w mÃ³wi jasno",
+      "body": "WrzesieÅ„ byÅ‚ skokiem przez wiÄ™kszy serwis. Kolejne miesiÄ…ce wyglÄ…dajÄ… spokojniej â€” dobry moment, by domknÄ…Ä‡ hamulce zanim znÃ³w â€žzÅ‚apie CiÄ™â€ awaria.",
+      "imageKey": "garage"
+    }
+  ]
+}
