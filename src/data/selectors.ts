@@ -27,5 +27,5 @@ export function pickRandomInsight(
 
 export function vehicleLabel(data: AppData): string {
   const { make, model, plate } = data.vehicle;
-  return `${make} ${model} Â· ${plate}`;
+  return `${make} ${model} - ${plate}`;
 }

@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "af-scaffold-2a11cfca57af4f33ac7e76ae210549c1",
-    "slug": "af-scaffold-2a11cfca57af4f33ac7e76ae210549c1",
+    "name": "Autofixer Cockpit",
+    "slug": "autofixer-cockpit",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
